@@ -19,11 +19,11 @@ Curated, deduplicated collection of AI agent skills (`SKILL.md`) synced from loc
 <!-- SKILLS_SUMMARY_START -->
 ## Skills Summary
 
-**Total unique skills:** 497 _(synced 2026-12-27)_
+**Total unique skills:** 503 _(synced 2026-12-27)_
 
 | Source | Count |
 |---|---:|
-| Core (Antigravity) | 20 |
+| Core (Antigravity) | 26 |
 | AI-Delegator | 3 |
 | Codex | 20 |
 | Claude Code (User) | 101 |

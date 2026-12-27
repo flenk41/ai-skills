@@ -1,0 +1,2 @@
+Upstream source: https://github.com/ifBars/blender-agent-studio/tree/main/plugins/blender-agent-studio/skills/blender-character-workflow
+License: MIT (upstream repository license)

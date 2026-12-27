@@ -1,0 +1,2 @@
+Upstream source: https://github.com/codepawl/creator-generalist/tree/main/plugins/3d-generalist/skills/sculpt-models
+License: MIT (upstream repository license)

@@ -1,0 +1,2 @@
+Upstream source: https://github.com/scenario-labs/skills/tree/main/skills/dcc/zbrush/scenario-zbrush-character-creature
+License: MIT (upstream repository license)

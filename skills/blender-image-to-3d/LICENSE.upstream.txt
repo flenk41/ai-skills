@@ -1,0 +1,2 @@
+Upstream source: https://github.com/majidmanzarpour/blender-game-skills/tree/main/skills/blender-image-to-3d
+License: MIT (upstream repository license)

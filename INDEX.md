@@ -1,10 +1,10 @@
 # AI Skills Index
 
-Total unique skills: **497** (last synced: 2026-12-27).
+Total unique skills: **503** (last synced: 2026-12-27).
 
 ## Categories
 
-- [Core (Antigravity)](#core-antigravity) (20)
+- [Core (Antigravity)](#core-antigravity) (26)
 - [AI-Delegator](#ai-delegator) (3)
 - [Codex](#codex) (20)
 - [Claude Code (User)](#claude-code-user) (101)
@@ -13,12 +13,14 @@ Total unique skills: **497** (last synced: 2026-12-27).
 - [Awesome Skills](#awesome-skills) (25)
 - [Claude DCP](#claude-dcp) (2)
 
-## Core (Antigravity) (20)
+## Core (Antigravity) (26)
 
 | Skill | Description |
 |---|---|
 | [`api-design`](skills/api-design/SKILL.md) | REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting f... |
 | [`backend-patterns`](skills/backend-patterns/SKILL.md) | Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API ro... |
+| [`blender-character-workflow`](skills/blender-character-workflow/SKILL.md) | Create, repair, rig, skin, animate, and export Blender characters, creatures, avatars, and facial rigs with deformation and runtime valid... |
+| [`blender-image-to-3d`](skills/blender-image-to-3d/SKILL.md) | Build a game-ready 3D asset in Blender from reference images (concept art, photos, turnarounds, sketches, screenshots) for any category,... |
 | [`cpp-coding-standards`](skills/cpp-coding-standards/SKILL.md) | C++ coding standards based on the C++ Core Guidelines (isocpp.github.io). Use when writing, reviewing, or refactoring C++ code to enforce... |
 | [`cpp-testing`](skills/cpp-testing/SKILL.md) | Use only when writing/updating/fixing C++ tests, configuring GoogleTest/CTest, diagnosing failing or flaky tests, or adding coverage/sani... |
 | [`design-taste-frontend`](skills/design-taste-frontend/SKILL.md) | Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and... |
@@ -27,15 +29,19 @@ Total unique skills: **497** (last synced: 2026-12-27).
 | [`git-workflow`](skills/git-workflow/SKILL.md) | Git workflow patterns including branching strategies, commit conventions, keeping history clean and readable, tidying local commits befor... |
 | [`graphify`](skills/graphify/SKILL.md) | Use for any question about a codebase, its architecture, file relationships, or project content — especially when graphify-out/ exists, w... |
 | [`logo-design`](skills/logo-design/SKILL.md) | Professional logo and brand-mark design, from brief to production files. Guides discovery and the design brief, concept generation, choos... |
+| [`model-characters`](skills/model-characters/SKILL.md) | Model 3D characters from a 2D image, turnaround, sketch or idea in any style: low-poly (PS1, chibi, anime), stylized sculpt, clean quad b... |
 | [`postgres-patterns`](skills/postgres-patterns/SKILL.md) | PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best practices. Use when de... |
 | [`python-patterns`](skills/python-patterns/SKILL.md) | Pythonic idioms, PEP 8 standards, type hints, and best practices for building robust, efficient, and maintainable Python applications. Us... |
 | [`python-testing`](skills/python-testing/SKILL.md) | Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements. Use when writing... |
 | [`react-patterns`](skills/react-patterns/SKILL.md) | React 18/19 patterns including hooks discipline, server/client component boundaries, Suspense + error boundaries, form actions, data fetc... |
 | [`remotion-best-practices`](skills/remotion-best-practices/SKILL.md) | Router for all Remotion skills |
+| [`scenario-zbrush-character-creature`](skills/scenario-zbrush-character-creature/SKILL.md) | Use when sculpting a realistic head, face, portrait, body or creature in ZBrush (anatomy, landmarks, proportions, "the face looks off", e... |
+| [`sculpt-models`](skills/sculpt-models/SKILL.md) | Sculpt characters, creatures, heads, rocks, cliffs, terrain and worn props in Blender 5.x, by hand or with bpy, or refine a Tripo mesh; m... |
 | [`security-review`](skills/security-review/SKILL.md) | Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or implementing payment/sen... |
 | [`sync-skills-github`](skills/sync-skills-github/SKILL.md) | Syncs local AI agent skills (Antigravity, Codex, Claude Code, and installed skill collections) into the local GitHub skills repository, r... |
 | [`systematic-debugging`](skills/systematic-debugging/SKILL.md) | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes |
 | [`test-driven-development`](skills/test-driven-development/SKILL.md) | Use when implementing any feature or bugfix, before writing implementation code |
+| [`uv-guided-texturing`](skills/uv-guided-texturing/SKILL.md) | UV-guided AI texturing and full PBR surface-layer pipeline for 3D game assets in Blender (rocks, props, buildings, trees, outfits, charac... |
 | [`verification-before-completion`](skills/verification-before-completion/SKILL.md) | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands a... |
 
 ## AI-Delegator (3)
