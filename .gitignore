@@ -1,0 +1,53 @@
+# === STRICT PRIVACY & MEMORY EXCLUSIONS ===
+# Personal memory, backups, notes, and local machine config MUST NEVER be pushed.
+/*memory*
+/*Memory*
+/*brain*
+/*Brain*
+MEMORY.md
+profile.md
+/brain/
+/backups/
+/notes/
+/archive/
+.sync-skills.local.json
+
+# Archives & backups
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+*.bak
+*.orig
+*.tmp
+
+# Secrets, keys & environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*secret*.json
+*secret*.yml
+*secret*.yaml
+*secret*.env
+*secret*.txt
+
+# Local databases & caches
+*.db
+*.sqlite
+*.sqlite3
+*.log
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+desktop.ini
