@@ -1,19 +1,19 @@
 # AI Skills Index
 
-Total unique skills: **503** (last synced: 2026-12-27).
+Total unique skills: **505** (last synced: 2026-12-30).
 
 ## Categories
 
-- [Core (Antigravity)](#core-antigravity) (26)
+- [Core (Antigravity)](#core-antigravity) (27)
 - [AI-Delegator](#ai-delegator) (3)
-- [Codex](#codex) (20)
+- [Codex](#codex) (21)
 - [Claude Code (User)](#claude-code-user) (101)
 - [Sumi Design](#sumi-design) (45)
 - [ECC](#ecc) (281)
 - [Awesome Skills](#awesome-skills) (25)
 - [Claude DCP](#claude-dcp) (2)
 
-## Core (Antigravity) (26)
+## Core (Antigravity) (27)
 
 | Skill | Description |
 |---|---|
@@ -41,6 +41,7 @@ Total unique skills: **503** (last synced: 2026-12-27).
 | [`sync-skills-github`](skills/sync-skills-github/SKILL.md) | Syncs local AI agent skills (Antigravity, Codex, Claude Code, and installed skill collections) into the local GitHub skills repository, r... |
 | [`systematic-debugging`](skills/systematic-debugging/SKILL.md) | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes |
 | [`test-driven-development`](skills/test-driven-development/SKILL.md) | Use when implementing any feature or bugfix, before writing implementation code |
+| [`ui-styles-and-figma-toolkit`](skills/ui-styles-and-figma-toolkit/SKILL.md) | Practical UI visual style guide and Figma asset/plugin workflow covering 7 core interface styles (Liquid Glass UI, Bento Grid UI, Spatial... |
 | [`uv-guided-texturing`](skills/uv-guided-texturing/SKILL.md) | UV-guided AI texturing and full PBR surface-layer pipeline for 3D game assets in Blender (rocks, props, buildings, trees, outfits, charac... |
 | [`verification-before-completion`](skills/verification-before-completion/SKILL.md) | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands a... |
 
@@ -52,7 +53,7 @@ Total unique skills: **503** (last synced: 2026-12-27).
 | [`ai-delegate`](skills/ai-delegate/SKILL.md) | Delegate coding, refactoring, test writing, and broad codebase audits via AI-Delegator MCP (OpenCode CLI + Git Safety Gateway) to minimiz... |
 | [`ai-delegate-ui`](skills/ai-delegate-ui/SKILL.md) | UI Design Craft Contract and Visual Art-Director Loop for building web interfaces with AI-Delegator. Load ONLY for frontend, HTML/CSS/JS,... |
 
-## Codex (20)
+## Codex (21)
 
 | Skill | Description |
 |---|---|
@@ -60,6 +61,7 @@ Total unique skills: **503** (last synced: 2026-12-27).
 | [`cinetic`](skills/cinetic/SKILL.md) | Direct, animate, score and review films using the Cinetic Remotion kit. Use for existing Cinetic projects, React or Remotion video reques... |
 | [`cinetic-studio`](skills/cinetic-studio/SKILL.md) | Direct, animate, score and finish launch films, motion graphics, kinetic typography, visual stories, product ads, software demos and feat... |
 | [`docx`](skills/docx/SKILL.md) | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files).... |
+| [`english-in-context`](skills/english-in-context/SKILL.md) | Адаптивная практика английского внутри обычных ответов на русском. Используй при включённом режиме английского в контексте или просьбе уч... |
 | [`executing-plans`](skills/executing-plans/SKILL.md) | Use when you have a written implementation plan to execute in a separate session with review checkpoints |
 | [`finishing-a-development-branch`](skills/finishing-a-development-branch/SKILL.md) | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work |
 | [`frontend-design`](skills/frontend-design/SKILL.md) | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, ty... |
